@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Zad13", "Zad13.csproj", "{3D4E9767-C5D8-C768-2B47-B25F02FCCBDC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3D4E9767-C5D8-C768-2B47-B25F02FCCBDC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3D4E9767-C5D8-C768-2B47-B25F02FCCBDC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3D4E9767-C5D8-C768-2B47-B25F02FCCBDC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3D4E9767-C5D8-C768-2B47-B25F02FCCBDC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {EC6B63A2-BEF9-4D2B-ADB6-D22D57DCD7B5}
+	EndGlobalSection
+EndGlobal
